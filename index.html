@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — KeyQuest: Piano Adventure</title>
+  <style>
+    :root {
+      --bg: #fbf8f1;
+      --card: #ffffff;
+      --ink: #1f2937;
+      --muted: #52606d;
+      --accent: #2f6f4e;
+      --accent-soft: #e9f4ee;
+      --border: #e5dfd3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2.25rem 2rem;
+      box-shadow: 0 8px 28px rgba(31, 41, 55, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 1.9rem;
+      margin-bottom: 0.6rem;
+      font-size: 1.22rem;
+      color: var(--accent);
+    }
+    p, li {
+      font-size: 1rem;
+    }
+    ul, ol {
+      padding-left: 1.35rem;
+    }
+    li { margin-bottom: 0.45rem; }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+      margin: 1.25rem 0;
+    }
+    .callout strong { color: var(--accent); }
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+    @media (max-width: 600px) {
+      main { padding: 1.5rem 1.25rem; }
+      h1 { font-size: 1.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Kids-Safe &bull; 100% On-Device &bull; Zero Ads</span>
+    <h1>Privacy Policy — KeyQuest: Piano Adventure</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 14, 2026<br />
+      <strong>Developer:</strong> Tom Cartwright<br />
+      <strong>Support &amp; Contact:</strong> <a href="https://github.com/tomcart/keyquest-privacy/issues">KeyQuest Support &amp; Privacy Inquiries</a>
+    </div>
+
+    <div class="callout">
+      <strong>Short Version:</strong> KeyQuest does not collect, track, sell, or transmit personal data. There are no accounts, no ads, and no third-party analytics. All microphone pitch detection and optional recital clips stay strictly on your iPad.
+    </div>
+
+    <h2>1. Our Commitment to Children's Privacy</h2>
+    <p>KeyQuest: Piano Adventure ("KeyQuest", "we", "our") is built for children and families learning real acoustic piano together. We follow a strict on-device, zero-tracking design:</p>
+    <ul>
+      <li><strong>No data collection:</strong> We do not collect, transmit, sell, or share personal information.</li>
+      <li><strong>No accounts or logins:</strong> Children never create online accounts, enter email addresses, or connect to social networks.</li>
+      <li><strong>No ads or third-party analytics:</strong> KeyQuest contains zero advertising SDKs, zero behavioral tracking, and zero third-party analytics frameworks.</li>
+      <li><strong>100% on-device audio processing:</strong> Piano listening and optional recital clips remain exclusively on your iPad.</li>
+    </ul>
+
+    <h2>2. Information Stored Strictly On-Device</h2>
+    <p>KeyQuest stores lightweight practice data locally inside your iPad's app sandbox so your child can continue their progress. None of this information leaves your device or is accessible to us:</p>
+    <ol>
+      <li><strong>Local Player Profiles &amp; Preferences:</strong> Locally chosen display name or nickname, selected storybook companion avatar, practice preferences, microphone calibration thresholds, and reference piano tuning (A4 frequency), stored in iOS <code>UserDefaults</code>.</li>
+      <li><strong>Practice Progress &amp; Parent Hub Insights:</strong> Completed worlds, stars earned, practice minutes, accuracy metrics, and tricky-bar notes stored locally on-device.</li>
+      <li><strong>Optional Local Recital Clips (.m4a):</strong> When a child completes a World Boss Recital or Songbook performance, KeyQuest may save a short local audio clip solely inside the app's private sandbox so parents can replay it in the Parent Hub.</li>
+    </ol>
+
+    <h2>3. Microphone &amp; Bluetooth MIDI Permissions</h2>
+    <ul>
+      <li><strong>Microphone:</strong> KeyQuest listens to your acoustic piano in real time to recognize played notes and calibrate ambient room noise. Audio is processed instantaneously on-device using Apple's audio and signal-processing frameworks (<code>AVAudioEngine</code> and <code>Accelerate</code>) and is never uploaded to any server.</li>
+      <li><strong>USB-C &amp; Bluetooth MIDI (Optional):</strong> If you connect a compatible digital piano or keyboard, KeyQuest receives standard local MIDI note events (key and velocity) to advance lessons.</li>
+    </ul>
+
+    <h2>4. Parental Controls &amp; Sharing</h2>
+    <ul>
+      <li><strong>Parent Hub Gate:</strong> Parent settings, progress summaries, recital clip management, and any external links sit behind an adult parental gate.</li>
+      <li><strong>Parent-Initiated Sharing:</strong> Recital clips are never uploaded automatically. If a parent chooses to share a clip using the standard iOS Share Sheet (for example, via AirDrop or Messages), that action is initiated and controlled solely by the parent through iOS.</li>
+    </ul>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>Because all profiles, progress data, and recital clips live only on your iPad:</p>
+    <ul>
+      <li>You can delete individual recital clips or player profiles directly inside the Parent Hub.</li>
+      <li>Deleting KeyQuest from your iPad permanently removes all locally stored app data and recordings.</li>
+    </ul>
+
+    <h2>6. Children's Privacy Standards (COPPA, GDPR-K &amp; UK Children's Code)</h2>
+    <p>KeyQuest is designed to comply with Apple's App Store Kids Category Guidelines, COPPA (US), GDPR (EU), and the UK ICO Age Appropriate Design Code (Children's Code). Because we do not collect or store personal data on external servers, there is no remote personal data to access, export, or erase.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If we ever update KeyQuest in a way that affects how privacy or data is handled, we will update this page and revise the Effective Date above prior to releasing the update.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>Questions about this Privacy Policy or KeyQuest? Reach out via <a href="https://github.com/tomcart/keyquest-privacy/issues">KeyQuest Support &amp; Privacy Inquiries</a>.</p>
+
+    <footer>
+      &copy; 2026 Tom Cartwright. KeyQuest: Piano Adventure.
+    </footer>
+  </main>
+</body>
+</html>
